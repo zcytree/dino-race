@@ -1,0 +1,18 @@
+# Cloudflare Workers 配置
+# 部署前：把下面 kv_namespaces 的 id 换成你自己创建的 KV 命名空间 ID
+# （创建方法见 README.md 第 2 步）
+
+name = "dino-race"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# 静态页面（public/index.html）由 Workers Static Assets 托管
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# 排行榜 / 用户数据存储
+[[kv_namespaces]]
+binding = "DB"
+id = "在这里填入你的KV命名空间ID"

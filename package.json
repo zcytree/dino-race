@@ -1,0 +1,13 @@
+{
+  "name": "dino-race",
+  "version": "1.0.0",
+  "private": true,
+  "description": "断网小恐龙复刻版 · 登录 + 排行榜 · Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
